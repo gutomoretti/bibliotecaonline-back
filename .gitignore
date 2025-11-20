@@ -1,0 +1,29 @@
+# Build outputs
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# Rider / VS / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Tests, logs, coverage
+TestResults/
+logs/
+coverage/
+*.log
+
+# NuGet / tooling
+*.nupkg
+packages/
+.nuget/
+
+# OS junk
+Thumbs.db
+.DS_Store
